@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جدول بسيط</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        tr:hover {
+            background-color: #e3f2fd;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 جدول الطلاب البسيط</h1>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>الرقم</th>
+                    <th>اسم الطالب</th>
+                    <th>التخصص</th>
+                    <th>المعدل</th>
+                    <th>الحالة</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>أحمد محمد</td>
+                    <td>علوم الحاسب</td>
+                    <td>4.5</td>
+                    <td>✅ نشط</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>فاطمة عبدالله</td>
+                    <td>الهندسة</td>
+                    <td>4.8</td>
+                    <td>✅ نشط</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>خالد إبراهيم</td>
+                    <td>إدارة الأعمال</td>
+                    <td>3.9</td>
+                    <td>⏸️ موقوف</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>سارة علي</td>
+                    <td>الطب</td>
+                    <td>4.7</td>
+                    <td>✅ نشط</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
